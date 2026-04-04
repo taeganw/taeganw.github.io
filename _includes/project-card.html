@@ -1,0 +1,18 @@
+<article class="card project-card">
+  <a class="project-card__media" href="{{ include.project.url | relative_url }}">
+    <img src="{{ include.project.image | relative_url }}" alt="{{ include.project.image_alt }}">
+  </a>
+  <div class="project-card__body">
+    <div class="eyebrow-row">
+      <span class="eyebrow">{{ include.project.category }}</span>
+      <span class="muted">{{ include.project.year }}</span>
+    </div>
+    <h3><a href="{{ include.project.url | relative_url }}">{{ include.project.title }}</a></h3>
+    <p>{{ include.project.summary }}</p>
+    <ul class="tag-list" aria-label="Project technologies">
+      {% for tech in include.project.tech %}
+      <li>{{ tech }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</article>

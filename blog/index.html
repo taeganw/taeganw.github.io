@@ -1,0 +1,21 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+eyebrow: Writing
+description: Notes and articles on cybersecurity, software, infrastructure, projects, and research.
+---
+<p>
+  This blog is designed for a simple GitHub Pages workflow: Markdown posts, front matter for metadata,
+  and enough structure for clean indexing, SEO, RSS, and homepage features without unnecessary tooling.
+</p>
+
+{% if site.posts.size > 0 %}
+<div class="grid grid--two">
+  {% for post in site.posts %}
+  <div>{% include post-card.html post=post %}</div>
+  {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">No posts published yet.</p>
+{% endif %}

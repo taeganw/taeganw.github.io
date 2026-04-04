@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}
+{% assign reading_time = words | divided_by: 180 | plus: 1 %}
+<article class="post">
+  <header class="page-hero page-hero--post">
+    <div class="shell">
+      <p class="eyebrow">{{ page.categories | first }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="page-hero__lede">{{ page.description }}</p>
+      <p class="post-meta">{{ page.date | date: "%B %-d, %Y" }} · {{ reading_time }} min read</p>
+      {% if page.tags %}
+      <ul class="tag-list" aria-label="Post tags">
+        {% for tag in page.tags %}
+        <li>{{ tag }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </header>
+  <section class="page-section">
+    <div class="shell prose-flow">
+      {{ content }}
+    </div>
+  </section>
+</article>

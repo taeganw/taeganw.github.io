@@ -1,0 +1,15 @@
+{
+  "name": "Taegan Williams",
+  "short_name": "Taegan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fa",
+  "theme_color": "#e7edf4",
+  "icons": [
+    {
+      "src": "/images/favicons/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

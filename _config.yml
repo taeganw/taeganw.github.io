@@ -1,0 +1,57 @@
+title: Taegan Williams
+email: taeganw@gmail.com
+description: >-
+  Cybersecurity engineer and researcher focused on industrial control system
+  security, threat analysis, software development, and infrastructure
+  automation.
+url: "https://taeganw.github.io"
+baseurl: ""
+timezone: America/Boise
+lang: en_US
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      image: /assets/images/social-card.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Taegan Williams
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      author: Taegan Williams
+twitter:
+  card: summary_large_image
+author:
+  name: Taegan Williams
+  email: taeganw@gmail.com
+logo: /images/favicons/logo.png
+social:
+  name: Taegan Williams
+  links:
+    - https://github.com/taeganw
+image: /assets/images/social-card.png
+feed:
+  path: feed.xml
+kramdown:
+  input: GFM
+exclude:
+  - vendor
+  - node_modules
+  - README.md

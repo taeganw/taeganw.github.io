@@ -1,0 +1,93 @@
+summary:
+  - Master of Science in Cybersecurity with hands-on experience in industrial control system security, protocol analysis, threat hunting, and security research.
+  - Builds secure software and automation tooling with Python, C/C++, infrastructure-as-code, and open-source security platforms.
+  - Brings a balanced portfolio across security research, engineering, training environments, and applied software delivery.
+experience:
+  - role: Critical Infrastructure Cyber Protection & Defense Analyst
+    organization: Idaho National Laboratory
+    location: Idaho Falls, Idaho
+    period: July 2021 - Present
+    highlights:
+      - Researches vulnerabilities in industrial control system equipment and protocols to improve defensive guidance and mitigations.
+      - Contributes to open-source tooling and analysis workflows used by threat hunters and analysts protecting critical infrastructure.
+      - Works across protocol analysis, reverse engineering, and research-driven defensive engineering.
+  - role: Graduate Research Assistant
+    organization: University of Idaho
+    location: Moscow, Idaho
+    period: August 2021 - December 2022
+    highlights:
+      - Helped design and administer on-site cybersecurity lab infrastructure for hands-on exercises and coursework.
+      - Built networked environments with visibility, monitoring, and educational tooling to support cyber range scenarios.
+      - Supported research at the intersection of training, automation, and resilient range design.
+  - role: Project Manager
+    organization: My Site Marketing
+    location: Remote
+    period: July 2020 - May 2022
+    highlights:
+      - Led front-end and back-end website changes, QA, SEO improvements, and client launches.
+      - Coordinated technical execution across design, content, and delivery constraints.
+  - role: Automation and Operations Technician Intern
+    organization: Idaho Forest Group
+    location: Idaho
+    period: May 2019 - August 2019
+    highlights:
+      - Worked with industrial automation systems and HMI development in Ignition.
+      - Gained practical exposure to operational technology environments and plant automation workflows.
+education:
+  - school: Idaho State University
+    location: Idaho
+    credential: Master of Business Administration
+    period: 2023 - Present
+    details:
+      - In progress, with emphasis on data-driven decision making, strategic marketing, and business analytics.
+  - school: University of Idaho
+    location: Idaho
+    credential: Master of Science in Cybersecurity
+    period: 2021 - 2023
+    details:
+      - Includes Critical Infrastructure and Resilience graduate study.
+      - Focused on ICS and SCADA security, automation, and security orchestration.
+  - school: University of Idaho
+    location: Idaho
+    credential: Bachelor of Science in Computer Science
+    period: 2017 - 2021
+    details:
+      - Minor in Mathematics
+      - Minor in Business
+      - Certificates in Entrepreneurship and Cybersecurity
+  - school: SANS Institute of Technology
+    location: Online
+    credential: Undergraduate Certificate in Applied Cyber Security
+    period: 2019 - 2020
+    details:
+      - Completed alongside GIAC-focused applied security training.
+certifications:
+  - GCIA
+  - GCIH
+  - GCFA
+  - GSEC
+capabilities:
+  - title: Security Research
+    items:
+      - ICS and SCADA security
+      - Protocol analysis
+      - Threat hunting
+      - Reverse engineering support
+  - title: Software Engineering
+    items:
+      - Python
+      - C and C++
+      - JavaScript
+      - Security-focused tooling
+  - title: Infrastructure and Automation
+    items:
+      - Ansible
+      - Terraform
+      - Docker
+      - Linux administration
+  - title: Platforms and Tools
+    items:
+      - Zeek
+      - Splunk
+      - Wireshark
+      - Ghidra
