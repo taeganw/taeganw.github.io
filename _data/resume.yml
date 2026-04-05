@@ -1,8 +1,19 @@
 summary:
-  - Master of Science in Cybersecurity with hands-on experience in industrial control system security, protocol analysis, threat hunting, and security research.
-  - Builds secure software and automation tooling with Python, C/C++, infrastructure-as-code, and open-source security platforms.
-  - Brings a balanced portfolio across security research, engineering, training environments, and applied software delivery.
+  - Application Security Engineer with hands-on experience protecting on-premises and cloud systems through threat assessment, secure coding guidance, and practical risk reduction.
+  - Works at the intersection of business security, automation, AI-assisted workflow improvement, and secure software delivery.
+  - Brings earlier experience in industrial control security, research, and infrastructure-heavy environments as a strong technical foundation rather than the current primary focus.
 experience:
+  - role: Application Security Engineer
+    organization: Corporate Tools
+    location: Remote
+    period: Present
+    highlights:
+      - Protects on-premises and cloud infrastructure by conducting threat assessments and partnering with developers and product teams to surface risk earlier.
+      - Helps implement secure coding practices and operational security controls that fit real product and business workflows.
+      - Implemented automated security validation, reduced high-risk access paths, and enabled automatable backups and repeatable security checks across more than 100,000 hosted websites.
+      - Built network intrusion detection workflows to evaluate outbound traffic against malicious infrastructure and identify compromised workloads at scale.
+      - Improved account protection workflows by locking client accounts when breached credentials are discovered online.
+      - Contributed to fraud reduction and increased automation of security best practices.
   - role: Critical Infrastructure Cyber Protection & Defense Analyst
     organization: Idaho National Laboratory
     location: Idaho Falls, Idaho
@@ -67,27 +78,27 @@ certifications:
   - GCFA
   - GSEC
 capabilities:
-  - title: Security Research
+  - title: Application Security
     items:
-      - ICS and SCADA security
-      - Protocol analysis
-      - Threat hunting
-      - Reverse engineering support
+      - Threat assessment
+      - Secure coding practices
+      - Account protection workflows
+      - Risk reduction across product teams
   - title: Software Engineering
     items:
       - Python
       - C and C++
       - JavaScript
       - Security-focused tooling
-  - title: Infrastructure and Automation
+  - title: Automation and AI
     items:
-      - Ansible
-      - Terraform
-      - Docker
-      - Linux administration
-  - title: Platforms and Tools
+      - Business process automation
+      - AI-assisted workflow design
+      - Security automation
+      - Repeatable operational controls
+  - title: Background and Platforms
     items:
-      - Zeek
-      - Splunk
-      - Wireshark
-      - Ghidra
+      - Industrial control security
+      - Cloud and on-prem environments
+      - Secure software delivery
+      - Research and technical writing

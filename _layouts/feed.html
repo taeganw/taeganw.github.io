@@ -1,0 +1,19 @@
+---
+layout: page
+---
+{% assign current_feed = site.data.feeds | where: "slug", page.feed_slug | first %}
+{% assign feed_posts = site.posts | where: "feed", page.feed_slug %}
+
+<p>
+  {{ current_feed.description }}
+</p>
+
+{% if feed_posts.size > 0 %}
+<div class="grid grid--two">
+  {% for post in feed_posts %}
+  <div>{% include post-card.html post=post %}</div>
+  {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">No posts published in this feed yet.</p>
+{% endif %}

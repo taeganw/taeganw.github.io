@@ -12,8 +12,8 @@ tech:
   - Security monitoring
   - Range design
   - ICS security
-featured: true
-order: 3
+featured: false
+order: 7
 links:
   - label: Related paper
     url: https://doi.org/10.53735/cisse.v10i1.167

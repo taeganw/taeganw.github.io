@@ -7,37 +7,35 @@ description: Background, focus areas, and working style for Taegan Williams.
 <div class="about-grid">
   <div class="prose-flow">
     <p>
-      I work across cybersecurity, software, and infrastructure with a focus on systems that need to be both technically sound and operationally realistic.
-      My strongest areas are industrial control system security, threat analysis, protocol-oriented research, and the engineering work required to support those efforts.
+      I work across application security, business security, software, and automation with a focus on systems that need to be both technically sound and operationally realistic.
+      My current strongest areas are secure software delivery, threat assessment, business process automation, and the engineering work required to turn security goals into repeatable practice.
     </p>
     <p>
-      That combination matters. A lot of security work becomes less useful when it is detached from implementation details, deployment constraints, or maintainability.
-      My background in software development and automation helps keep the work grounded in how real environments are designed and operated.
+      At Corporate Tools, that means protecting on-premises and cloud infrastructure by working closely with developers and product teams, identifying risks early, and helping implement secure coding practices before problems become production issues.
     </p>
     <p>
-      I’ve contributed to cyber range development, training environments, research projects, and applied engineering efforts ranging from infrastructure automation to client-facing web delivery.
-      The common thread is a preference for practical, defensible systems over novelty for its own sake.
+      My earlier background includes industrial control security research, cyber range development, and infrastructure-heavy work. That experience still shapes how I think, but the site now reflects where my work is heading: business-aware security engineering, AI-assisted automation, and systems that improve operational outcomes.
     </p>
     <p>
       Areas I care most about:
     </p>
     <ul>
-      <li>ICS and critical infrastructure security</li>
-      <li>Threat hunting and research-driven defense</li>
-      <li>Secure software and tooling</li>
-      <li>Infrastructure automation and reproducible lab environments</li>
-      <li>Technical communication that makes complex work usable</li>
+      <li>Application security and secure coding practices</li>
+      <li>Business security and fraud reduction</li>
+      <li>AI and automation for business process improvement</li>
+      <li>Account protection and defensive workflow design</li>
+      <li>Technical communication that makes security work usable</li>
     </ul>
   </div>
   <aside class="callout">
     <p class="eyebrow">Short bio</p>
-    <h2>Builder with a security-first lens</h2>
+    <h2>Security-minded builder focused on business outcomes</h2>
     <p>
-      I’m a cybersecurity engineer and researcher with graduate training in cybersecurity, GIAC certifications,
-      and hands-on experience in industrial control security, software development, and infrastructure automation.
+      I’m an application security engineer with graduate training in cybersecurity, GIAC certifications,
+      and hands-on experience across business security, software development, automation, and earlier industrial control security work.
     </p>
     <p>
-      When I’m evaluating opportunities, I look for work where careful analysis, clear writing, and credible implementation all matter.
+      I’m most interested in work where careful analysis, clear writing, secure engineering, and process improvement all matter at the same time.
     </p>
   </aside>
 </div>

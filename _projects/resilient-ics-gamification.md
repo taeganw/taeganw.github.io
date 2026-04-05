@@ -12,8 +12,8 @@ tech:
   - Containerization
   - Cyber range design
   - Technical writing
-featured: true
-order: 1
+featured: false
+order: 5
 links:
   - label: View paper
     url: https://doi.org/10.53735/cisse.v10i1.167

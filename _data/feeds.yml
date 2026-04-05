@@ -1,0 +1,20 @@
+- slug: business-automation
+  name: Business Automation
+  description: Writing on AI-assisted workflow design, automation strategy, and business process improvement.
+  rss_path: /feeds/business-automation.xml
+- slug: personal-automation
+  name: Personal Automation
+  description: Notes on automation patterns, systems, and experiments used in my own work and life.
+  rss_path: /feeds/personal-automation.xml
+- slug: cybersecurity
+  name: Cybersecurity
+  description: Application security, account protection, secure development practices, and defensive engineering.
+  rss_path: /feeds/cybersecurity.xml
+- slug: ai-advancements
+  name: AI Advancements
+  description: Writing on practical AI capabilities, implementation tradeoffs, and how they change product and operations work.
+  rss_path: /feeds/ai-advancements.xml
+- slug: personal
+  name: Personal
+  description: Personal writing, reflections, and broader thoughts across work, growth, and technical life.
+  rss_path: /feeds/personal.xml

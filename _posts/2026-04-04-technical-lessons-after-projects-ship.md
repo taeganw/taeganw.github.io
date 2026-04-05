@@ -4,6 +4,7 @@ description: A short framework for identifying which engineering lessons are act
 date: 2026-04-04 09:30:00 -0600
 categories:
   - Projects and lessons learned
+feed: personal
 tags:
   - software
   - lessons learned

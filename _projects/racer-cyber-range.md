@@ -12,8 +12,8 @@ tech:
   - Wazuh
   - Suricata
   - Docker
-featured: true
-order: 4
+featured: false
+order: 8
 links:
   - label: GitHub repository
     url: https://github.com/taeganw/RACER

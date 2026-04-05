@@ -12,8 +12,8 @@ tech:
   - CTI
   - Research methods
   - Analysis workflows
-featured: true
-order: 2
+featured: false
+order: 6
 ---
 Threat hunting often fails less because of tooling and more because of weak framing. When the available time window is short, the ability to form and refine a credible hypothesis matters more than adding one more dashboard or data source.
 

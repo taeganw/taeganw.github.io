@@ -1,0 +1,14 @@
+<div class="grid grid--three">
+  {% for feed in site.data.feeds %}
+  <article class="card feed-card">
+    <div class="eyebrow-row">
+      <span class="eyebrow">{{ feed.name }}</span>
+    </div>
+    <p>{{ feed.description }}</p>
+    <div class="button-row">
+      <a class="button button--secondary" href="{{ '/blog/' | append: feed.slug | append: '/' | relative_url }}">View posts</a>
+      <a class="button button--secondary" href="{{ feed.rss_path | relative_url }}">RSS</a>
+    </div>
+  </article>
+  {% endfor %}
+</div>

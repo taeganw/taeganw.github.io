@@ -3,10 +3,11 @@ layout: default
 ---
 {% assign words = content | number_of_words %}
 {% assign reading_time = words | divided_by: 180 | plus: 1 %}
+{% assign current_feed = site.data.feeds | where: "slug", page.feed | first %}
 <article class="post">
   <header class="page-hero page-hero--post">
     <div class="shell">
-      <p class="eyebrow">{{ page.categories | first }}</p>
+      <p class="eyebrow">{{ current_feed.name | default: page.categories | first }}</p>
       <h1>{{ page.title }}</h1>
       <p class="page-hero__lede">{{ page.description }}</p>
       <p class="post-meta">{{ page.date | date: "%B %-d, %Y" }} · {{ reading_time }} min read</p>

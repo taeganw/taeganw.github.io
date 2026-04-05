@@ -1,9 +1,7 @@
 title: Taegan Williams
-email: taeganw@gmail.com
 description: >-
-  Cybersecurity engineer and researcher focused on industrial control system
-  security, threat analysis, software development, and infrastructure
-  automation.
+  Application security engineer focused on business security, AI, secure
+  software delivery, and automation that improves operational resilience.
 url: "https://taeganw.github.io"
 baseurl: ""
 timezone: America/Boise
@@ -40,7 +38,6 @@ twitter:
   card: summary_large_image
 author:
   name: Taegan Williams
-  email: taeganw@gmail.com
 logo: /images/favicons/logo.png
 social:
   name: Taegan Williams
@@ -55,3 +52,8 @@ exclude:
   - vendor
   - node_modules
   - README.md
+feed_metadata:
+  title:
+    type: string
+  description:
+    type: string

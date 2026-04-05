@@ -2,7 +2,8 @@
 {% assign reading_time = words | divided_by: 180 | plus: 1 %}
 <article class="card post-card">
   <div class="eyebrow-row">
-    <span class="eyebrow">{{ include.post.categories | first }}</span>
+    {% assign current_feed = site.data.feeds | where: "slug", include.post.feed | first %}
+    <span class="eyebrow">{{ current_feed.name | default: include.post.categories | first }}</span>
     <span class="muted">{{ include.post.date | date: "%B %-d, %Y" }} · {{ reading_time }} min read</span>
   </div>
   <h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h3>
