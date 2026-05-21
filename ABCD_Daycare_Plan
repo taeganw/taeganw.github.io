@@ -1,0 +1,115 @@
+# ABCD Daycare Website Plan
+
+## Context
+
+Building a static GitHub Pages website for ABCD Daycare, a three-generation family-run daycare in Hayden, Idaho. Founded in 1969 by Berta and Fred Bjurstrom (name = initials of their 4 kids: Andy, Barbara, Clayton, Dan). Currently operated by Andy & Chris Bjurstrom at 3252 W Robison Ave, Hayden, ID. Third generation: daughter Ashley Lenz is lead Pre-K teacher.
+
+The client has brand assets (colors/logo) to be provided later. Starting with placeholder content, real assets swapped in afterward.
+
+Reference design: https://www.moscowdayschool.org/ — clean, warm, image-forward, minimal nav.
+
+Hosting: GitHub Pages (static HTML/CSS/JS, no build tools needed).
+
+---
+
+## Pages
+
+1. **Home** — hero, tagline, brief intro, age-group room cards, testimonial, news snippet
+2. **About** — family story (3 generations), mission, history timeline (1969 → 1994 → present)
+3. **Programs** — age-group rooms (Infants, Toddlers, Preschool, Pre-K), philosophy
+4. **Enrollment** — enrollment process, waitlist note, contact form
+5. **Contact** — address (3252 W Robison Ave, Hayden ID), phone, hours, embedded Google Map
+
+---
+
+## File Structure
+
+```
+/
+├── index.html          # Home
+├── about.html
+├── programs.html
+├── enrollment.html
+├── contact.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js         # mobile nav toggle, smooth scroll
+└── images/
+    └── placeholder/    # placeholder images until client provides assets
+```
+
+---
+
+## Design System (mimicking Moscow Day School)
+
+- **Layout**: Full-width sections, centered content max-width ~1100px
+- **Colors** (warm family-friendly palette, to be replaced with client brand):
+  - Primary: deep teal `#2C6E6A`
+  - Accent: warm amber `#F2A63B`
+  - Background: white / light gray `#F8F8F6`
+  - Text: dark charcoal `#2D2D2D`
+- **Typography**: Google Fonts — `Nunito` (headings, friendly/rounded) + `Open Sans` (body)
+- **Nav**: Fixed top bar, logo left, links right, hamburger on mobile
+- **Hero**: Full-viewport image with overlay + tagline "Play. Learn. Grow. — Three Generations Strong."
+- **Sections**: Alternating white/light-gray backgrounds, generous padding
+- **Cards**: Age-group room cards with icon/image, title, short description
+- **Footer**: Address, hours, social links (Facebook/Instagram placeholders), copyright
+
+---
+
+## Homepage Sections
+
+1. **Hero** — full-height, background image, overlay, tagline + CTA button "Enroll Today"
+2. **Our Story** — 2-column: text (3-generation intro) + family photo placeholder
+3. **Our Programs** — 4 cards: Infants, Toddlers, Preschool, Pre-K
+4. **Why ABCD** — 3 icon+text highlights (Low ratios, Family-owned since 1969, Experienced educators)
+5. **Testimonial** — pull quote block
+6. **News / In the Community** — 2-3 article snippets linking to external news
+7. **Footer**
+
+---
+
+## Key Content Points to Weave In
+
+- Founded 1969, name from 4 kids' initials (Andy, Barbara, Clayton, Dan)
+- 1994: Andy & Chris took over (29 years of operation by 2020)
+- Ashley Lenz (daughter) = 3rd generation, lead Pre-K teacher
+- Hayden location: 3252 W Robison Ave
+- Community-focused; navigated COVID with PPP loans; closed CDA branch 2022 to consolidate
+- Known for addressing post-COVID child development needs (behavioral, speech)
+
+---
+
+## News Articles to Reference
+
+- "All in the family: The ABCD family is all-in for the kids" — Coeur d'Alene Press
+- "THE DAYCARE DILEMMA" — Coeur d'Alene Press
+- "Child care industry is on the brink of collapse" — Bonner County Daily Bee
+- "North Idaho childcare businesses struggle" — krem.com
+
+These will appear as a "In the News" section on the homepage and/or About page, with placeholders for the actual URLs.
+
+---
+
+## Implementation Steps
+
+1. Set up file structure and `styles.css` design system (variables, reset, typography, layout)
+2. Build `index.html` (all homepage sections)
+3. Build `about.html` (family story, timeline)
+4. Build `programs.html` (room cards, philosophy)
+5. Build `enrollment.html` (process steps, contact form)
+6. Build `contact.html` (address, hours, map embed placeholder)
+7. Add `main.js` (mobile nav, smooth scroll)
+8. Add `_config.yml` (empty, just to signal GitHub Pages)
+9. Verify all internal links work, mobile responsive
+
+---
+
+## Verification
+
+- Open `index.html` in browser, check all sections render
+- Resize to mobile (375px) — nav collapses to hamburger, cards stack
+- Click all nav links — pages load correctly
+- Enrollment form submits (static form — use Formspree or mailto fallback)
+- Confirm placeholder images are sized correctly for swap-in
